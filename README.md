@@ -1,5 +1,5 @@
 # Weather Shower
-
+A fun project.
 A Chrome extension that showers snow, rain, chocolate or fire over the website you are viewing.
 
 ## Tech stack
