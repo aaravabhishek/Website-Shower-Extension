@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Weather Shower",
+  "version": "1.0",
+  "description": "Shower snow, rain, chocolate or fire over any website.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_popup": "popup.html", "default_title": "Weather Shower" }
+}

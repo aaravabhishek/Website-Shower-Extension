@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 240px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif; }
+  h1 { font-size: 16px; margin: 0 0 10px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  button { font: inherit; padding: 12px 4px; border: 0; border-radius: 10px; cursor: pointer; color: #fff; }
+  [data-fx=snow] { background: #3b82a6; }
+  [data-fx=rain] { background: #31519c; }
+  [data-fx=chocolate] { background: #6b3f24; }
+  [data-fx=fire] { background: #c2410c; }
+  [data-fx=stop] { grid-column: span 2; background: #555; }
+  label { display: block; margin: 12px 0 0; }
+  input { width: 100%; }
+  #msg:not(:empty) { margin-top: 8px; }
+</style>
+<h1>Weather Shower</h1>
+<div class="grid">
+  <button data-fx="snow">❄️ Snow</button>
+  <button data-fx="rain">🌧️ Rain</button>
+  <button data-fx="chocolate">🍫 Chocolate</button>
+  <button data-fx="fire">🔥 Fire</button>
+  <button data-fx="stop">Stop</button>
+</div>
+<label>Amount <input id="amount" type="range" min="30" max="400" value="150"></label>
+<div id="msg" role="status"></div>
+<script src="popup.js"></script>
